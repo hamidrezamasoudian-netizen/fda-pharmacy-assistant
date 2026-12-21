@@ -1,0 +1,10 @@
+node_modules/
+.browser-profile/
+.setup-done*
+site-map/
+run.log
+run-log.txt
+fda-assistant.zip
+profile.json
+docs/*
+!docs/README.md

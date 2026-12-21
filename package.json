@@ -1,0 +1,23 @@
+{
+  "name": "fda-pharmacy-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "دستیار مرورگری برای سامانه امور داروخانه‌ها my.fda.gov.ir (تمدید پروانه مسئول فنی، دانشگاه علوم پزشکی سمنان)",
+  "engines": {
+    "node": ">=12"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "login": "node src/cli.mjs login",
+    "register": "node src/cli.mjs register",
+    "explore": "node src/cli.mjs explore",
+    "recon": "node src/cli.mjs recon",
+    "request": "node src/cli.mjs request",
+    "status": "node src/cli.mjs status",
+    "splain": "node src/splain.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.21.0"
+  }
+}

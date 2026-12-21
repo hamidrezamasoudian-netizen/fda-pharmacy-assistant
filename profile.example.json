@@ -1,0 +1,21 @@
+{
+  "_راهنما": "این فایل را کپی کن به profile.json و فقط مقدارهای لازم را پر کن. profile.json را برای کسی نفرست؛ فقط در رایانه خودت می‌ماند.",
+  "nationalId": "",
+  "mobile": "",
+  "birthDate": "",
+  "firstName": "",
+  "lastName": "",
+  "province": "سمنان",
+  "city": "",
+  "university": "دانشگاه علوم پزشکی سمنان",
+  "docs": {
+    "currentLicense": "docs/parvaneh-ghabli.pdf",
+    "educationCertificate": "docs/govahi-bazamooz-5sale.pdf",
+    "pharmacyDegree": "docs/madrak-darookhane.pdf",
+    "nationalCard": "docs/karte-melli.pdf",
+    "birthCertificate": "docs/shenasnameh.pdf",
+    "photo": "docs/ask.jpg",
+    "contract": "docs/qarardad.pdf",
+    "undertaking": "docs/taahod.pdf"
+  }
+}
